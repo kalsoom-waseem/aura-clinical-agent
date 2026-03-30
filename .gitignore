@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+*.log
+knowledge_base/pdfs/*.pdf
+chroma_db/
